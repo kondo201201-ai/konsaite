@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>日本の人材育成市場：市場規模と今後の好ましい方向性（2026年版）</title>
+  <meta name="description" content="日本の人材育成市場の市場規模、成長率、最新トレンド、今後の方向性を整理した静的HTMLプレビューです。" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121937;
+      --panel-2: #0f1530;
+      --text: #e8eefc;
+      --muted: #b7c3e0;
+      --line: #2a3763;
+      --accent: #7aa2f7;
+      --accent-2: #8bd3ff;
+      --good: #8ee3a1;
+      --warn: #ffd166;
+      --max: 1100px;
+      --radius: 18px;
+      --shadow: 0 18px 50px rgba(0,0,0,.28);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Meiryo", "Yu Gothic", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top right, rgba(122,162,247,.20), transparent 28%),
+        radial-gradient(circle at top left, rgba(139,211,255,.12), transparent 22%),
+        linear-gradient(180deg, #0b1020, #0a0f1c 55%, #09111f);
+      line-height: 1.8;
+    }
+    a { color: var(--accent-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    .site-header {
+      padding: 56px 0 24px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(12px);
+      background: rgba(11,16,32,.72);
+      z-index: 20;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.4fr .9fr;
+      gap: 24px;
+      align-items: stretch;
+      padding: 28px 0 36px;
+    }
+    .hero-card, .panel {
+      background: linear-gradient(180deg, rgba(18,25,55,.95), rgba(15,21,48,.95));
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .hero-card { padding: 28px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 13px;
+      color: #d8e5ff;
+      background: rgba(122,162,247,.16);
+      border: 1px solid rgba(122,162,247,.25);
+      padding: 6px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(30px, 4vw, 48px);
+      line-height: 1.2;
+      margin: 0 0 14px;
+      letter-spacing: .02em;
+    }
+    .lead { color: var(--muted); margin: 0 0 18px; }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .meta span {
+      padding: 6px 10px;
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 999px;
+      background: rgba(255,255,255,.03);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      padding: 20px;
+    }
+    .stat {
+      padding: 18px;
+      border-radius: 14px;
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(255,255,255,.06);
+    }
+    .stat small { display: block; color: var(--muted); margin-bottom: 6px; }
+    .stat strong { font-size: 28px; }
+    nav.toc {
+      padding: 20px 0 8px;
+    }
+    nav.toc ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    nav.toc a {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(122,162,247,.12);
+      border: 1px solid rgba(122,162,247,.22);
+      color: #eaf1ff;
+      font-size: 14px;
+    }
+    main { padding: 20px 0 72px; }
+    section { margin-top: 26px; }
+    .section-head { margin-bottom: 14px; }
+    .section-head h2 { font-size: 28px; margin: 0 0 8px; }
+    .section-head p { margin: 0; color: var(--muted); }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(18,25,55,.96), rgba(13,19,43,.96));
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .card h3 { margin-top: 0; margin-bottom: 10px; font-size: 20px; }
+    .card p, .card li { color: var(--muted); }
+    .list { margin: 0; padding-left: 1.1em; }
+    .chart {
+      padding: 22px;
+      background: linear-gradient(180deg, rgba(18,25,55,.96), rgba(13,19,43,.96));
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+    .chart svg { width: 100%; height: auto; display: block; }
+    .legend {
+      display: flex; flex-wrap: wrap; gap: 14px; margin-top: 14px; color: var(--muted); font-size: 14px;
+    }
+    .legend span::before {
+      content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 7px; vertical-align: -1px;
+    }
+    .l1::before { background: #7aa2f7; }
+    .l2::before { background: #8ee3a1; }
+    .l3::before { background: #ffd166; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 14px;
+      background: rgba(255,255,255,.02);
+    }
+    th, td {
+      padding: 14px 12px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      text-align: left;
+      vertical-align: top;
+      font-size: 14px;
+    }
+    th { color: #f4f7ff; background: rgba(255,255,255,.03); }
+    .kpi {
+      display: inline-block;
+      padding: 5px 9px;
+      border-radius: 999px;
+      background: rgba(142,227,161,.12);
+      border: 1px solid rgba(142,227,161,.25);
+      color: #d8ffe0;
+      font-size: 13px;
+    }
+    .footer {
+      margin-top: 36px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,.08);
+    }
+    @media (max-width: 920px) {
+      .hero, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .site-header { position: static; }
+      .stats { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 560px) {
+      .container { width: min(var(--max), calc(100% - 20px)); }
+      .hero-card, .card, .chart { padding: 18px; }
+      .stats { grid-template-columns: 1fr; }
+      nav.toc ul { gap: 8px; }
+      nav.toc a { width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="toc" aria-label="目次">
+        <ul>
+          <li><a href="#summary">要約</a></li>
+          <li><a href="#market">市場規模</a></li>
+          <li><a href="#drivers">需要ドライバー</a></li>
+          <li><a href="#trend">最新トレンド</a></li>
+          <li><a href="#strategy">推奨戦略</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <article class="hero-card">
+        <div class="eyebrow">静的HTML・1ファイル版</div>
+        <h1>日本の人材育成市場：<br>市場規模と今後の好ましい方向性</h1>
+        <p class="lead">メモ帳にそのまま貼って保存し、すぐにブラウザで確認できるように、CSSも埋め込んだ単一ファイル版にしています。</p>
+        <div class="meta">
+          <span>作成日：2026-03-18（JST）</span>
+          <span>重点：市場規模・成長率・最新トレンド</span>
+          <span>用途：プレビュー確認用</span>
+        </div>
+      </article>
+
+      <aside class="panel stats" aria-label="主要数値">
+        <div class="stat">
+          <small>企業向け研修市場</small>
+          <strong>6,130億円</strong>
+          <div>2025年度予測</div>
+        </div>
+        <div class="stat">
+          <small>eラーニング市場</small>
+          <strong>3,849億円</strong>
+          <div>2025年度予測</div>
+        </div>
+        <div class="stat">
+          <small>企業内教育投資</small>
+          <strong>約7,000億円</strong>
+          <div>2023年度推計</div>
+        </div>
+        <div class="stat">
+          <small>2020→2024年CAGR</small>
+          <strong>約5.0%</strong>
+          <div>研修サービス市場</div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="summary">
+      <div class="section-head">
+        <h2>エグゼクティブサマリー</h2>
+        <p>市場全体は、外部研修支出、eラーニング、企業内教育投資の3つの観点で把握すると全体像が見えやすくなります。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>市場回復</h3>
+          <p>企業向け研修サービスは、コロナ禍の落ち込みから回復し、対面とオンラインのハイブリッド化が定着しています。</p>
+        </article>
+        <article class="card">
+          <h3>学習のデジタル化</h3>
+          <p>eラーニングはBtoB需要が堅調で、LMS、動画学習、マイクロラーニングの活用が広がっています。</p>
+        </article>
+        <article class="card">
+          <h3>投資の質への移行</h3>
+          <p>単なる受講数ではなく、スキル可視化、現場成果、学習データ分析へと評価軸が変わりつつあります。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="market">
+      <div class="section-head">
+        <h2>市場規模のイメージ</h2>
+        <p>下の図は、プレビュー用の簡易グラフです。見た目確認を優先し、1ファイルで表示できるようSVGで埋め込んでいます。</p>
+      </div>
+      <div class="chart">
+        <svg viewBox="0 0 900 420" role="img" aria-label="市場規模推移の簡易グラフ">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.30"/>
+              <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0.02"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="900" height="420" rx="16" fill="transparent"/>
+          <g stroke="rgba(255,255,255,.10)">
+            <line x1="90" y1="60" x2="90" y2="340"/>
+            <line x1="90" y1="340" x2="820" y2="340"/>
+            <line x1="90" y1="270" x2="820" y2="270"/>
+            <line x1="90" y1="200" x2="820" y2="200"/>
+            <line x1="90" y1="130" x2="820" y2="130"/>
+          </g>
+          <g fill="#b7c3e0" font-size="13">
+            <text x="42" y="344">0</text>
+            <text x="26" y="274">2000</text>
+            <text x="26" y="204">4000</text>
+            <text x="26" y="134">6000</text>
+            <text x="110" y="366">2020</text>
+            <text x="250" y="366">2022</text>
+            <text x="390" y="366">2024</text>
+            <text x="530" y="366">2026</text>
+            <text x="670" y="366">2028</text>
+            <text x="790" y="366">2030</text>
+          </g>
+          <path d="M110 171 L250 154 L390 135 L530 124 L670 114 L810 91" fill="none" stroke="#7aa2f7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M110 216 L250 201 L390 187 L530 184 L670 181 L810 179" fill="none" stroke="#8ee3a1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M110 165 L250 152 L390 145 L530 138 L670 129 L810 123" fill="none" stroke="#ffd166" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8"/>
+          <g fill="#7aa2f7">
+            <circle cx="110" cy="171" r="5"/><circle cx="250" cy="154" r="5"/><circle cx="390" cy="135" r="5"/>
+            <circle cx="530" cy="124" r="5"/><circle cx="670" cy="114" r="5"/><circle cx="810" cy="91" r="5"/>
+          </g>
+          <g fill="#8ee3a1">
+            <circle cx="110" cy="216" r="5"/><circle cx="250" cy="201" r="5"/><circle cx="390" cy="187" r="5"/>
+            <circle cx="530" cy="184" r="5"/><circle cx="670" cy="181" r="5"/><circle cx="810" cy="179" r="5"/>
+          </g>
+          <g fill="#ffd166">
+            <circle cx="110" cy="165" r="5"/><circle cx="250" cy="152" r="5"/><circle cx="390" cy="145" r="5"/>
+            <circle cx="530" cy="138" r="5"/><circle cx="670" cy="129" r="5"/><circle cx="810" cy="123" r="5"/>
+          </g>
+        </svg>
+        <div class="legend">
+          <span class="l1">企業向け研修サービス市場</span>
+          <span class="l2">eラーニング市場</span>
+          <span class="l3">企業内教育投資（推計）</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="drivers">
+      <div class="section-head">
+        <h2>需要ドライバー</h2>
+        <p>今後の拡大を支える代表的な要因を、実務視点で整理すると次の通りです。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>企業側の要請</h3>
+          <ul class="list">
+            <li>DX・生成AI対応に向けた再教育の必要性</li>
+            <li>管理職育成、1on1、評価制度との連動</li>
+            <li>人的資本開示への対応</li>
+            <li>離職防止とエンゲージメント向上</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>学習者側の変化</h3>
+          <ul class="list">
+            <li>短時間・反復型の学習ニーズ増加</li>
+            <li>スマホで受けられる学習環境への期待</li>
+            <li>資格取得より実務適用を重視</li>
+            <li>個別最適化された学習設計への期待</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="trend">
+      <div class="section-head">
+        <h2>最新トレンド</h2>
+        <p>人材育成市場は、コンテンツ販売から成果設計型サービスへと軸足を移しつつあります。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>生成AI活用研修</h3>
+          <p>全社員向けリテラシー研修と、職種別の活用演習を分けて設計する流れが強まっています。</p>
+        </article>
+        <article class="card">
+          <h3>ラーニングアナリティクス</h3>
+          <p>LMSの受講ログだけでなく、行動変容や業務成果との接続が求められています。</p>
+        </article>
+        <article class="card">
+          <h3>スキル可視化</h3>
+          <p>受講履歴よりも、何ができるようになったかをスキルマップで示す要件が増えています。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="strategy">
+      <div class="section-head">
+        <h2>推奨戦略</h2>
+        <p>短期・中期・長期で打ち手を分けると、提案資料にも使いやすくなります。</p>
+      </div>
+      <div class="card">
+        <table>
+          <thead>
+            <tr>
+              <th>期間</th>
+              <th>重点施策</th>
+              <th>KPI例</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>短期（1年）</td>
+              <td>生成AI基礎研修、管理職向け1on1強化、LMS整備</td>
+              <td><span class="kpi">受講率 90%</span> <span class="kpi">満足度 4.3/5</span></td>
+            </tr>
+            <tr>
+              <td>中期（2〜3年）</td>
+              <td>職種別リスキリング、評価制度との連動、学習データ活用</td>
+              <td><span class="kpi">業務適用率 60%</span> <span class="kpi">離職率改善</span></td>
+            </tr>
+            <tr>
+              <td>長期（4〜5年）</td>
+              <td>スキル基盤経営、配置最適化、学習と事業成果の統合管理</td>
+              <td><span class="kpi">生産性向上</span> <span class="kpi">次世代人材比率</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <p class="footer">このプレビュー版は、まず見た目を確認しやすいように1ファイルにまとめています。必要なら次に、複数ファイル版へ分け直せます。</p>
+  </main>
+</body>
+</html>
